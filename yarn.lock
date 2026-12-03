@@ -1823,21 +1823,12 @@
   integrity sha512-fgFsmnRFyTzkNGdyAGloCpbMlBVeeajaz7njIovDfzaFZImR7ADo6TqoJ1xaP399bBT2JFH9cdONfP1De114aw==
 
 "@storybook/addon-a11y@^11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-a11y/-/addon-a11y-11.0.0.tgz#75a3172c0e4eb55b83a1da392686add46e2de993"
-  integrity sha512-k+a69+gWhJ2frYm6pLSNfjmrXHYXKLWFP98iFKFWUEk+4eInJXsDbHmBtIIWKP/GuOo2kp6P4YAoF3JIwQNgDQ==
+  version "11.0.1"
   dependencies:
     axe-core "^4.2.0"
 
 "@storybook/addon-links@^11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.0.0.tgz#e66c096bce03cbdcd99863e5240b270ac95c4038"
-  integrity sha512-FPUkKlKim/bRNppvzYUGvCQwstdhWFgKwD6qyII+qhYjbNrdmRRE4C3WKK9yF7HoQM0LP5Ht1AopCQL4W1gsDA==
-
-"@storybook/addon-webpack5-compiler-babel@^4.0.1":
-  version "4.0.1"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-webpack5-compiler-babel/-/addon-webpack5-compiler-babel-4.0.1.tgz#6306df1b09cd913a998ff49900c89dfbd66cfb2d"
-  integrity sha512-1oTh6264hFGl40D5YCPhnpuirXeBSNo+7L8MZ4pKMLRLOsnK8CKC3Yp4L+tGySsJFsem8RXau8eZAQskf2Re/g==
+  version "11.0.1"
   dependencies:
     "@babel/core" "^7.26.0"
     babel-loader "^10.0.0"
@@ -1864,9 +1855,7 @@
     webpack-virtual-modules "^0.6.0"
 
 "@storybook/cli@^11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@storybook/cli/-/cli-11.0.0.tgz#6bfa85e4d3a32f8bbf5a6fc547518d4757f40100"
-  integrity sha512-IgiECBVKs982BlPszZBybrVgevmxoPmucL2ZrSMZoCb44eFHiPM2utSosR8Lg1t+9SkTe0Cn7JelyISC6NOQYQ==
+  version "11.0.1"
   dependencies:
     create-storybook "11.0.0"
     storybook "11.0.0"
@@ -1898,9 +1887,7 @@
     webpack "5"
 
 "@storybook/react-webpack5@^11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@storybook/react-webpack5/-/react-webpack5-11.0.0.tgz#766f41daca65770f7b6dc0d88e85246d065e922a"
-  integrity sha512-LSLdkbA/8ki6Xsc6HEYvfnUUp3sNglpj9YFq7ji8XuV93iFTNetDtg3gmc5ClGhh+AAmL2X8479Ewc6xQ1gNxA==
+  version "11.0.1"
   dependencies:
     "@storybook/builder-webpack5" "11.0.0"
     "@storybook/preset-react-webpack" "11.0.0"
