@@ -2036,7 +2036,7 @@
   dependencies:
     "@babel/types" "^7.28.2"
 
-"@types/convert-source-map@^2.0.0":
+"@types/convert-source-map@^2.0.0", "@types/convert-source-map@^2.0.3":
   version "2.0.3"
   resolved "https://registry.yarnpkg.com/@types/convert-source-map/-/convert-source-map-2.0.3.tgz#e586c22ca4af2d670d47d32d7fe365d5c5558695"
   integrity sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==
@@ -3420,15 +3420,16 @@ prop-types@^15.6.2:
     react-is "^16.13.1"
 
 react-docgen@^8.0.0:
-  version "8.0.4"
-  resolved "https://registry.yarnpkg.com/react-docgen/-/react-docgen-8.0.4.tgz#9f2060552ff987b7b758a099edbd38df2627a6ac"
-  integrity sha512-gIYjtVTU4NCWZnb/LXVSWfClZXnjzX3+xxi69Tkfu4YsmYuqiOk8giLkKt/WwxWqh+U66CTh8Kqbha1uPv8/qQ==
+  version "8.0.5"
+  resolved "https://registry.yarnpkg.com/react-docgen/-/react-docgen-8.0.5.tgz#51f3a4aa09838330ccd8f4d9f2f70a00fc259726"
+  integrity sha512-Msnq+qK+OqSG1dHOYUROyEwiq0oW58cQyIy72AkgEyq4r9RQ2m5cwBvYzc1gk3uIPUqjc2z1GPZcYnUgn9h45w==
   dependencies:
     "@babel/core" "^7.28.0"
     "@babel/traverse" "^7.28.0"
     "@babel/types" "^7.28.2"
     "@types/babel__core" "^7.20.5"
     "@types/babel__traverse" "^7.20.7"
+    "@types/convert-source-map" "^2.0.3"
     "@types/doctrine" "^0.0.9"
     "@types/resolve" "^1.20.2"
     doctrine "^3.0.0"
